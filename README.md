@@ -8,6 +8,7 @@
 *Building practical technology for banking, business and everyday operations.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-aspireuser001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aspireuser001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zafar%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zafar-r-khan-8912b18a/)
 ![Location](https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge)
 ![Experience](https://img.shields.io/badge/Experience-12%2B%20Years-blue?style=for-the-badge)
 
