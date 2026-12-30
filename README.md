@@ -1,44 +1,73 @@
-## BusinessOS Monorepo
+<div align="center">
 
-BusinessOS is a cloud-based, multi-tenant Business Management Platform (CRM + Accounting + Inventory + HR/Payroll).
+# 👋 Hi, I'm Zafar Khan
 
-### Structure
+### Senior Technical Engineer — ATM / Kiosk / IT Solutions  
+### Web & Business Application Builder | Abu Dhabi, UAE 🇦🇪
 
-- `apps/api`: TypeScript/Express backend (PostgreSQL, Sequelize, JWT, RBAC, multi-tenancy)
-- `apps/web`: Frontend (to be added in a later phase)
+*Building practical technology for banking, business and everyday operations.*
 
-### Quickstart (Dev)
+[![GitHub](https://img.shields.io/badge/GitHub-aspireuser001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aspireuser001)
+![Location](https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge)
+![Experience](https://img.shields.io/badge/Experience-12%2B%20Years-blue?style=for-the-badge)
 
-1. Copy env and adjust values:
-   - `cp .env.example .env`
-2. Start dependencies and API:
-   - `docker compose up -d --build`
-3. API runs at `http://localhost:4000`.
+</div>
 
-### Tech
+---
 
-- Node.js (TypeScript, Express)
-- PostgreSQL
-- Sequelize ORM
-- JWT Auth, RBAC Middleware
-- Multi-tenancy via `tenant_id` scoping
+## 🚀 About Me
 
-### Phases
+- 🏧 **12+ years** of experience with ATM, CDM, POS, kiosk and cash-recycler systems
+- 🛠️ Specialist in installation, configuration, troubleshooting, host connectivity and SLA support
+- 💻 Building HRMS, CRM, e-commerce and business automation applications
+- 🌐 Interested in AI workflows, fintech, self-service banking and smart business tools
+- 🇦🇪 Based in **Abu Dhabi, UAE**
 
-- Phase 1: Auth, Tenants, Users, Customers, Quotes, Invoices (single tenant)
-- Phase 2: True multi-tenancy, Chart of Accounts, Transactions, Basic Reports
-- Phase 3: Inventory, Purchase, HR/Payroll, Deep Integrations
-- Phase 4: Mobile, Advanced Analytics, Bank Integrations
+## 🏦 ATM & Self-Service Expertise
 
-- 👋 Hi, I’m @aspireuser001
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+`NCR Atleos` • `Diebold Nixdorf` • `Wincor` • `Hyosung` • `Hitachi` • `GRG`
 
-<!---
-aspireuser001/aspireuser001 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- ATM / CDM / Kiosk installation and deployment
+- FLM & SLM technical support
+- Switch-end configuration and host connectivity
+- EJ log analysis and fault diagnosis
+- Preventive maintenance and SLA management
+- Machine relocation and site readiness
+
+## 💻 Tech Stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## ⭐ Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**HRMS Enterprise**](https://github.com/aspireuser001/hrms-enterprise) | Human Resource Management System for employee and HR operations |
+| [**AGIT ATM App**](https://github.com/aspireuser001/-agit-atm-app) | ATM ticketing application built with Kotlin |
+| [**E-commerce Website**](https://github.com/aspireuser001/ecommerce-website) | Modern e-commerce experience with Next.js, Tailwind CSS and Stripe |
+| **BusinessOS** | Multi-tenant CRM, accounting, inventory and HR/payroll platform concept |
+
+## 🌱 Currently Exploring
+
+- AI-assisted business workflows
+- Smart ATM monitoring and ticketing
+- HRMS and payroll automation for UAE businesses
+- Modern full-stack web applications
+
+---
+
+<div align="center">
+
+### ⚡ Technology that works in the real world
+
+*ATM expertise • Business software • Automation • Continuous learning*
+
+</div>
