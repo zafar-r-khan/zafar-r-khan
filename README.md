@@ -1,74 +1,83 @@
 <div align="center">
 
-# 👋 Hi, I'm Zafar Khan
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zafar%20Khan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Technical%20Engineer%20%7C%20ATM%20%2F%20Kiosk%20%2F%20IT&descAlignY=58&descSize=18" width="100%"/>
 
-### Senior Technical Engineer — ATM / Kiosk / IT Solutions  
-### Web & Business Application Builder | Abu Dhabi, UAE 🇦🇪
+<a href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=aspireuser001&style=for-the-badge&color=blueviolet" alt="profile views"/>
 
-*Building practical technology for banking, business and everyday operations.*
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-aspireuser001-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aspireuser001)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zafar%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zafar-r-khan-8912b18a/)
-![Location](https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge)
-![Experience](https://img.shields.io/badge/Experience-12%2B%20Years-blue?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C9FF&center=true&vCenter=true&width=720&lines=12%2B+Years+ATM+%2F+CDM+%2F+Kiosk+Engineering;Building+HRMS%2C+CRM+%26+Business+Automation;NCR+Atleos+%7C+Diebold+Nixdorf+%7C+Hyosung+%7C+Hitachi;Aspire+Gulf+%E2%80%94+Abu+Dhabi%2C+UAE" alt="Typing SVG"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🏧 **12+ years** of experience with ATM, CDM, POS, kiosk and cash-recycler systems
-- 🛠️ Specialist in installation, configuration, troubleshooting, host connectivity and SLA support
-- 💻 Building HRMS, CRM, e-commerce and business automation applications
-- 🌐 Interested in AI workflows, fintech, self-service banking and smart business tools
-- 🇦🇪 Based in **Abu Dhabi, UAE**
+Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems across the UAE and India. I install, configure and support self-service banking machines end to end — switch-end configuration, host connectivity, EJ log analysis, deployment and SLA-driven field service — and I build the software around them: HRMS, CRM and business automation.
 
-## 🏦 ATM & Self-Service Expertise
-
-`NCR Atleos` • `Diebold Nixdorf` • `Wincor` • `Hyosung` • `Hitachi` • `GRG`
-
-- ATM / CDM / Kiosk installation and deployment
-- FLM & SLM technical support
-- Switch-end configuration and host connectivity
-- EJ log analysis and fault diagnosis
-- Preventive maintenance and SLA management
-- Machine relocation and site readiness
-
-## 💻 Tech Stack
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-## ⭐ Featured Projects
-
-| Project | What it does |
-|---|---|
-| [**HRMS Enterprise**](https://github.com/aspireuser001/hrms-enterprise) | Human Resource Management System for employee and HR operations |
-| [**AGIT ATM App**](https://github.com/aspireuser001/-agit-atm-app) | ATM ticketing application built with Kotlin |
-| [**E-commerce Website**](https://github.com/aspireuser001/ecommerce-website) | Modern e-commerce experience with Next.js, Tailwind CSS and Stripe |
-| **BusinessOS** | Multi-tenant CRM, accounting, inventory and HR/payroll platform concept |
-
-## 🌱 Currently Exploring
-
-- AI-assisted business workflows
-- Smart ATM monitoring and ticketing
-- HRMS and payroll automation for UAE businesses
-- Modern full-stack web applications
+- 🏦 **Machines:** NCR Atleos SelfServ · Diebold Nixdorf DN · Wincor CDM V4 / ProCash · Hyosung · Hitachi SR · GRG H68V / H22
+- 📍 **Based in:** Abu Dhabi, UAE · Aspire Gulf
+- 🌐 **Website:** [sell4meweb.rf.gd](https://sell4meweb.rf.gd)
+- 💼 **LinkedIn:** [zafar-r-khan-8912b18a](https://www.linkedin.com/in/zafar-r-khan-8912b18a/)
 
 ---
 
+## 🛠️ Tech Stack
+
 <div align="center">
 
-### ⚡ Technology that works in the real world
+<img src="https://skillicons.dev/icons?i=php,mysql,js,ts,nodejs,kotlin,html,css,postgres,git,github,vscode&perline=12" alt="Tech stack"/>
 
-*ATM expertise • Business software • Automation • Continuous learning*
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does |
+|---|---|
+| [**HRMS Enterprise**](https://github.com/aspireuser001/hrms-enterprise) | Professional HRMS for UAE businesses — employees, payroll, attendance, leave, recruitment, English/Arabic |
+| [**AGIT ATM App**](https://github.com/aspireuser001/-agit-atm-app) | ATM ticketing app for field engineers — ATM/CDM/POS/kiosk support and SLA tracking |
+| [**E-commerce Website**](https://github.com/aspireuser001/ecommerce-website) | Modern e-commerce website with Next.js, Tailwind CSS and Stripe |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aspireuser001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aspireuser001&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=aspireuser001&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aspireuser001&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aspireuser001/aspireuser001/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aspireuser001/aspireuser001/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/aspireuser001/aspireuser001/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
 
 </div>
