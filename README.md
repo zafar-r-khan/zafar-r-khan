@@ -49,8 +49,8 @@ Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aspireuser001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aspireuser001&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aspireuser001&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aspireuser001&theme=tokyonight" height="165"/>
 
 <br/>
 
