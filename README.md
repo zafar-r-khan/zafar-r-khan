@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=aspireuser001&style=for-the-badge&color=blueviolet" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=zafar-r-khan&style=for-the-badge&color=blueviolet" alt="profile views"/>
 
 <br/><br/>
 
@@ -39,9 +39,9 @@ Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems 
 
 | Project | What it does |
 |---|---|
-| [**HRMS Enterprise**](https://github.com/aspireuser001/hrms-enterprise) | Professional HRMS for UAE businesses — employees, payroll, attendance, leave, recruitment, English/Arabic |
-| [**AGIT ATM App**](https://github.com/aspireuser001/-agit-atm-app) | ATM ticketing app for field engineers — ATM/CDM/POS/kiosk support and SLA tracking |
-| [**E-commerce Website**](https://github.com/aspireuser001/ecommerce-website) | Modern e-commerce website with Next.js, Tailwind CSS and Stripe |
+| [**HRMS Enterprise**](https://github.com/zafar-r-khan/hrms-enterprise) | Professional HRMS for UAE businesses — employees, payroll, attendance, leave, recruitment, English/Arabic |
+| [**AGIT ATM App**](https://github.com/zafar-r-khan/-agit-atm-app) | ATM ticketing app for field engineers — ATM/CDM/POS/kiosk support and SLA tracking |
+| [**E-commerce Website**](https://github.com/zafar-r-khan/ecommerce-website) | Modern e-commerce website with Next.js, Tailwind CSS and Stripe |
 
 ---
 
@@ -49,16 +49,16 @@ Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aspireuser001&theme=tokyonight" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aspireuser001&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zafar-r-khan&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zafar-r-khan&theme=tokyonight" height="165"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=aspireuser001&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com/?user=zafar-r-khan&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aspireuser001&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zafar-r-khan&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
