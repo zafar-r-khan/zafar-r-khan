@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Zafar%20Khan&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Technical%20Engineer%20%7C%20ATM%20%2F%20Kiosk%20%2F%20IT&descAlignY=58&descSize=18" width="100%"/>
 
-<a href="mailto:ncr4me@gmail.com"><img src="https://img.shields.io/badge/Email-ncr4me%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:ncr4me@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/zafar-r-khan-8912b18a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Abu%20Dhabi-UAE-00732F?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://komarev.com/ghpvc/?username=zafar-r-khan&style=for-the-badge&color=blueviolet" alt="profile views"/>
 
