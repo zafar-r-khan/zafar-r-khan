@@ -20,6 +20,7 @@ Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems 
 
 - 🏦 **Machines:** NCR Atleos SelfServ · Diebold Nixdorf DN · Wincor CDM V4 / ProCash · Hyosung · Hitachi SR · GRG H68V / H22
 - 📍 **Based in:** Abu Dhabi, UAE · Aspire Gulf
+- 🌐 **Portfolio:** [zafar-r-khan.github.io](https://zafar-r-khan.github.io)
 - 🌐 **Website:** [sell4meweb.rf.gd](https://sell4meweb.rf.gd)
 - 💼 **LinkedIn:** [zafar-r-khan-8912b18a](https://www.linkedin.com/in/zafar-r-khan-8912b18a/)
 
