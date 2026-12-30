@@ -25,6 +25,48 @@ Senior Technical Engineer with **12+ years** in ATM, CDM, POS and kiosk systems 
 
 ---
 
+## 🏆 Highlights
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/100%2B-ATM%20Installations-0f2027?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/25%25-Downtime%20Reduced-2c5364?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/12%2B%20Years-Experience-203a43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FLM%20%2F%20SLM-Maintenance-00732F?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🏧 Machine Expertise
+
+| Manufacturer | Specialty | Models / Series |
+|---|---|---|
+| **NCR (Atleos)** | ATM | SelfServ 20 / 80 Series |
+| **Diebold Nixdorf** | ATM / Banking | DN Series 100 / 200 / 400 |
+| **Wincor Nixdorf** | Kiosk & CDM | CDM V4, ProCash |
+| **Hyosung** | ATM | Series 5 & 8 |
+| **Hitachi** | Cash Recycling | SR7500 / SR9500 Series |
+| **GRG Banking** | Deposit & Recycler | H68V / H22 Series |
+
+**Core work:** ATM switch-end configuration · Host connectivity testing · EJ log review · Cash recycler & CDM/BNA calibration · Kiosk deployment · POS systems · Site survey, relocation & go-live sign-off · SLA reporting
+
+---
+
+## 💼 Experience
+
+- **Senior Technical Engineer** — Aspire Gulf Information Technology, Abu Dhabi *(Mar 2014 – Present)*
+  100+ ATM/CDM/BNA installations and preventive maintenance across the UAE; FLM/SLM on NCR, Diebold Nixdorf, Hyosung, Hitachi and GRG; 25% downtime reduction; trains junior engineers and client teams.
+- **Senior Customer Support Engineer** — NCR Corporation India *(Sep 2012 – Dec 2013)*
+  On-site ATM diagnosis and repair, FLM/SLM operations, incident documentation.
+- **Customer Support Engineer** — DSM Infocom, India *(Nov 2011 – Sep 2012)*
+  ATM, PC peripheral and network support; Windows Server and remote desktop infrastructure.
+
+**Education:** ADCHPN (Computer Hardware, Peripheral & Networking) · ADCA (Computer Application)
+**Languages:** English · Hindi · Urdu
+
+---
+
 ## 🛠️ Tech Stack
 
 <div align="center">
